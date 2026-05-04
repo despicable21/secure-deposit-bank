@@ -1,0 +1,14 @@
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Node / Hardhat (если добавите)
+node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
